@@ -14,7 +14,7 @@
 	},
 	"dependencies": {
 		"@astrojs/sitemap": "3.7.4",
-		"astro": "7.3.5",
+		"astro": "7.4.7",
 		"astro-typograf": "4.0.0",
 		"fast-glob": "3.3.3",
 		"nanostores": "1.5.4",
